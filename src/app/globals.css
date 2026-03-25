@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --saffron: #FF6B00;
+  --saffron-light: #FFF0E6;
+  --saffron-dark: #CC4E00;
+  --india-green: #138808;
+  --india-green-light: #E8F5E9;
+  --navy: #1A237E;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 100vh;
+    position: relative;
+  }
+}
+
+@layer utilities {
+  .font-baloo {
+    font-family: var(--font-baloo), sans-serif;
+  }
+  .font-noto {
+    font-family: var(--font-noto), sans-serif;
+  }
+  .text-saffron {
+    color: var(--saffron);
+  }
+  .bg-saffron {
+    background-color: var(--saffron);
+  }
+  .bg-saffron-light {
+    background-color: var(--saffron-light);
+  }
+  .border-saffron {
+    border-color: var(--saffron);
+  }
+}
+
+/* Smooth page transitions */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.3s ease forwards;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6d3d1;
+  border-radius: 2px;
+}
